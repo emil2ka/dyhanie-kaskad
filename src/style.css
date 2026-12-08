@@ -237,7 +237,12 @@ html.ready .cover .btn { animation: rise .9s cubic-bezier(.2, .8, .2, 1) 1.3s bo
 .loading .ring i:nth-child(6) { background: #ee6a4c; }
 @keyframes spin { to { transform: rotate(360deg); } }
 
-.credit { display: flex; align-items: center; gap: 10px; margin-top: 30px; font-size: 13.5px; font-weight: 700; letter-spacing: .01em; color: var(--soft); }
-.credit i { width: 26px; height: 2px; border-radius: 2px; background: var(--blue); }
 html.ready .cover .credit { animation: rise .9s cubic-bezier(.2, .8, .2, 1) 1.6s both; }
-@media (max-aspect-ratio: 9/10) { .credit { margin-top: 14px; font-size: 12px; } }
+.credit { margin-top: 34px; padding-left: 18px; border-left: 3px solid var(--blue); }
+.credit small { display: block; font-size: 11.5px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--soft); }
+.credit b { display: block; margin-top: 7px; font-family: var(--head); font-weight: 800; font-size: clamp(24px, 2.3vw, 36px); line-height: 1.12; letter-spacing: -.015em; color: var(--ink); }
+.credit b span { font-style: italic; font-weight: 600; color: var(--blue); }
+.credit em { display: inline-block; margin-top: 11px; padding: 5px 14px; border-radius: 99px; background: var(--ink); color: #fff; font-style: normal; font-size: 13px; font-weight: 800; letter-spacing: .04em; }
+.mark .by { margin-left: 16px; padding: 7px 14px; border-radius: 99px; background: var(--paper); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .7); font-family: var(--body); font-size: 12.5px; font-weight: 800; letter-spacing: .01em; color: var(--ink); }
+@media (max-width: 1180px) { .mark .by { display: none; } }
+@media (max-aspect-ratio: 9/10) { .credit { margin-top: 14px; padding-left: 12px; } .credit b { font-size: 20px; } .credit em { margin-top: 7px; font-size: 11.5px; padding: 3px 11px; } }
