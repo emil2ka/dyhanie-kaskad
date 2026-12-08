@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru" data-view="cover">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Каскад энергии</title>
+<meta name="author" content="Засыпкин Петр, Кенесов Ерзат (ПО2602)">
+<meta name="description" content="Как клетка спускает сахар по ступеням и на каждой берёт плату АТФ. Биология, 10 класс, § 40–46">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2325b3aa'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23f2b035'/%3E%3C/svg%3E">
+</head>
+<body>
+<canvas id="c" aria-label="Трёхмерная гора-каскад: по её ступеням спускается сахар"></canvas>
+<svg id="leaders" aria-hidden="true"></svg>
+<div id="tags" aria-hidden="true"></div>
+
+<header class="top">
+  <button class="mark" data-go="cover"><i></i>Каскад энергии</button>
+  <nav id="nav" aria-label="Главы"></nav>
+</header>
+
+<section class="cover" id="cover">
+  <p class="kicker">Биология · 10 класс · § 40–46</p>
+  <h1><span>Каскад</span><span>энергии</span></h1>
+  <p class="lead">Клетка не сжигает сахар разом, а спускает его по ступеням. На каждой ступени она берёт плату — монету АТФ.</p>
+  <button class="btn primary big" data-act="start">Спустить глюкозу <b>→</b></button>
+  <p class="credit"><i></i>Засыпкин Петр и Кенесов Ерзат · ПО2602</p>
+</section>
+
+<aside class="alt" aria-hidden="true"><b>100 %</b><i></i><em>0 %</em></aside>
+<section class="panel" id="panel" aria-live="polite"></section>
+<div class="readout" id="readout" aria-live="polite"></div>
+<p class="foot">← → листать · пробел — действие · потяни мышью, чтобы повертеть · F — весь экран · B — чёрный экран</p>
+<div class="loading" id="loading"><div class="ring"><i style="transform:rotate(0deg) translate(21px)"></i><i style="transform:rotate(60deg) translate(21px)"></i><i style="transform:rotate(120deg) translate(21px)"></i><i style="transform:rotate(180deg) translate(21px)"></i><i style="transform:rotate(240deg) translate(21px)"></i><i style="transform:rotate(300deg) translate(21px)"></i></div><span>Поднимаемся на гору…</span></div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
